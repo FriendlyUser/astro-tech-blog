@@ -62,8 +62,7 @@ const SITEMAP_EXCLUDE = [/\/tags\//, /\/old_site\/$/];
 export default defineConfig({
   site: SITE,
   markdown: {
-    processor: unified(),
-    remarkPlugins: [remarkDropLeadingH1],
+    processor: unified({ remarkPlugins: [remarkDropLeadingH1] }),
   },
   vite: { plugins: [tailwindcss()] },
   cache: {
